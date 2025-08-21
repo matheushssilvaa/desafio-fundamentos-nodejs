@@ -1,0 +1,52 @@
+{
+  "tasks": [
+    {
+      "id": "26c40e08-4a90-4d3f-9190-edf7151dd26b",
+      "title": "Minha primeira task",
+      "description": "Descrição da primeira task",
+      "completed_at": null,
+      "created_at": "2025-08-21T23:13:49.124Z",
+      "updated_at": "2025-08-21T23:13:49.124Z"
+    },
+    {
+      "id": "73e1ceb9-db03-4d05-b24d-9247a649db59",
+      "title": "Task 01",
+      "description": "Descrição da Task 01",
+      "completed_at": null,
+      "created_at": "2025-08-21T23:48:49.212Z",
+      "updated_at": "2025-08-21T23:48:49.212Z"
+    },
+    {
+      "id": "6f7a6b49-fc91-45e1-9610-0eb7e475ca8c",
+      "title": "Task 02",
+      "description": "Descrição da Task 02",
+      "completed_at": null,
+      "created_at": "2025-08-21T23:48:49.220Z",
+      "updated_at": "2025-08-21T23:48:49.220Z"
+    },
+    {
+      "id": "32271bfe-5227-43e6-bff8-079fc8f034ff",
+      "title": "Task 03",
+      "description": "Descrição da Task 03",
+      "completed_at": null,
+      "created_at": "2025-08-21T23:48:49.223Z",
+      "updated_at": "2025-08-21T23:48:49.223Z"
+    },
+    {
+      "id": "09b05934-583c-4a38-9940-c82440a158a9",
+      "title": "Task 04",
+      "description": "Descrição da Task 04",
+      "completed_at": null,
+      "created_at": "2025-08-21T23:48:49.226Z",
+      "updated_at": "2025-08-21T23:48:49.226Z"
+    },
+    {
+      "id": "dbb77fbb-c309-4a0c-b7f5-9b31ef1ead40",
+      "title": "Task 05",
+      "description": "Descrição da Task 05",
+      "completed_at": null,
+      "created_at": "2025-08-21T23:48:49.228Z",
+      "updated_at": "2025-08-21T23:48:49.228Z"
+    }
+  ]
+}
